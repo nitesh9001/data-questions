@@ -1,0 +1,235 @@
+[{
+  "day1": [
+    {
+      "Id": 1,
+      "Question": "Hi! I’m your EasySpeak buddy 🙂 Aaj hum English bolne ka confidence build karenge.",
+      "Answer": "",
+      "Options": null,
+      "Type": "txt"
+    },
+    {
+      "Id": 2,
+      "Question": "Shuruat karte hai greeting se. Jab hum kisi se milte hain, English me kya bolte hain?",
+      "Answer": "Hello",
+      "Options": [
+        "A) Hello",
+        "B) Bye"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 3,
+      "Question": "Great! 👏 Hello = Namaste. Ab apna naam English me likho. Type: Hello! My name is _____",
+      "Answer": null,
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 4,
+      "Question": "Nice try! 🙂 Tumne English me apna naam bola. Ab hum seekhenge kaise batate hain ki hum kaha se hain. Sahi sentence choose karo:",
+      "Answer": "I am from Delhi",
+      "Options": [
+        "I am from Delhi",
+        "I from Delhi"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 5,
+      "Question": "Great! 👏 'I am from Delhi' Matlab: Main Delhi se hoon. Ab tum English me bata sakte ho tum kaha se ho. Type: I am from ______",
+      "Answer": null,
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 6,
+      "Question": "Ab apna goal English me likho: Type: 'I want to improve my English.' Matlab: 'Mai apna english sudharana chahta hu'",
+      "Answer": "I want to improve my English",
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 7,
+      "Question": "Perfect! ✨ Tum apna goal English me express kar rahe ho. Ab ek naya useful word seekhte hai. Word: Hungry = Bhookh. Sentence likho: 'I am hungry.'",
+      "Answer": "I am hungry",
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 8,
+      "Question": "Matlab ki ‘Mujhe bhook lagi hai’. Great! 👏 Ab imagine karo tum ek shop pe ho aur tumhe bohot pyaas lagi hai. English mein pani kaise mangoge? Type: 'I want water, please.'",
+      "Answer": "I want water, please",
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 9,
+      "Question": "💡Pro Tip: 'Please' lagane se baat polite yani Vinamra ho jati hai!",
+      "Answer": "",
+      "Options": null,
+      "Type": "Banner"
+    },
+    {
+      "Id": 10,
+      "Question": "Superb! 💧 Matlab ‘Kripya karke mujhe paani dijiye’. Ab shop ke baad bus mein ho aur ticket chahiye. Kya bologe?",
+      "Answer": "One ticket please",
+      "Options": [
+        "One ticket please",
+        "Water please"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 11,
+      "Question": "Perfect! 👏 “One ticket please.” Matlab ‘ek ticket chaiye’. Ab thoda 'Small Talk' karte hain. Agar koi aapse puche: 'How are you?', toh aap kya bologe? Type: 'I am fine, thank you.' Matlab: ‘Mai thk hu, shukriya puchne ke liye’",
+      "Answer": "I am fine, thank you",
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 12,
+      "Question": "💡Pro Tip: 'Small Talk' matlab chote vartalaap karna",
+      "Answer": "",
+      "Options": null,
+      "Type": "Banner"
+    },
+    {
+      "Id": 13,
+      "Question": "Gazab! 🔥 Ab agar aapko unka naam puchna ho, toh? Type: 'What is your name?'",
+      "Answer": null,
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 14,
+      "Question": "Genius! Jab wo naam batayein, toh unhe impress karne ke liye bolo: 'Nice to meet you!' (Aap se milkar khushi hui)",
+      "Answer": "",
+      "Options": null,
+      "Type": "txt"
+    },
+    {
+      "Id": 15,
+      "Question": "Final Boss Level! 🔥 Agar koi aapse puche: 'Do you speak English?' Darna nahi hai! Confidence se ye choose karo:",
+      "Answer": "Yes, a little!",
+      "Options": [
+        "No English",
+        "Yes, a little!"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 16,
+      "Question": "CHAMPION! 🏆 Aapne basic English conversation unlock kar li hai. Ab ek saath pura intro type karo: 'Hello! My name is ____. I am from ____. I want to improve my English. I feel confident!'",
+      "Answer": null,
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 17,
+      "Question": "Sahi full intro choose karo:",
+      "Answer": "Hello! My name is Bobby. I am from Delhi. I want to improve my English.",
+      "Options": [
+        "Hello! My name is Bobby. I am from Delhi. I want to improve my English.",
+        "Hello! Name Rahul. From Delhi. Want improve English."
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 18,
+      "Question": "Fantastic! 🎉 You have levelled Up! 🚀 Scenario: Aap rasta bhool gaye ho. Sentence: 'Excuse me, ____ is the station?'",
+      "Answer": "Where",
+      "Options": [
+        "What",
+        "Where",
+        "Who"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 19,
+      "Question": "Perfect! Where matlab 'Kahan'. 📍 ‘Where is the station?’ matlab ‘Station kaha hai?’ Guess the English phrase from these emojis! 😃 + 🤝 + 👋",
+      "Answer": "Nice to meet you.",
+      "Options": [
+        "I am angry.",
+        "Nice to meet you.",
+        "Where is my bag?"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 20,
+      "Question": "You nailed it! 🎯 ‘Nice to meet you’ is the right answer. Ab hum ‘The Outside World’ chapter starts karenge. 🚗 Tayyar ho?",
+      "Answer": "",
+      "Options": null,
+      "Type": "txt"
+    },
+    {
+      "Id": 21,
+      "Question": "Socho aap ek auto-rickshaw mein ho. Aapko driver se puchna hai 'Kitna hua?'. English mein ise kehte hain: 'How much?' Type: 'How much for the ride?' Matlab: ‘Swari ka kitna bhaada hua’",
+      "Answer": null,
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 22,
+      "Question": "Great! 🚕 Ab socho driver ne bola ‘50 Rupees’. Aapko lagta hai zyada hai. Aap kahoge: 'That is too much!' (Ye bohot zyada hai). Try typing it:",
+      "Answer": "That is too much!",
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 23,
+      "Question": "Practice makes perfect! ✨ Ab ek choti si quiz. Agar aapko rasta puchna hai, toh aap kya bologe?",
+      "Answer": "Where is the hospital?",
+      "Options": [
+        "Where is the hospital?",
+        "I like hospital."
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 24,
+      "Question": "Correct! Ab ek real-life situation: Aapko pyaas lagi hai aur shop pe sirf cold drinks hain. Aapko 'Paani' chahiye. Fill the blank: 'Do you have ____?'",
+      "Answer": "water",
+      "Options": null,
+      "Type": "fill"
+    },
+    {
+      "Id": 25,
+      "Question": "⚡ POWER MOVE! ⚡ Aapne rasta puchna, paise puchna, aur cheezein mangna seekh liya hai. Revision! Q: 'Madad chahiye'",
+      "Answer": "I need help.",
+      "Options": [
+        "I need help.",
+        "I am fine."
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 26,
+      "Question": "Q: 'Aap kaise ho?'",
+      "Answer": "How are you?",
+      "Options": [
+        "Who are you?",
+        "How are you?"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 27,
+      "Question": "100% Score! 🔥 🥳 CONGRATULATIONS! 🥳 Energy toh bohot hai aap mein! 🔥 Kya aap abhi 'Next Level' par jaana chahte ho, ya Kal continue karenge?",
+      "Answer": null,
+      "Options": [
+        "Let’s go",
+        "Not now"
+      ],
+      "Type": "select"
+    },
+    {
+      "Id": 28,
+      "Question": "Perfect! Thoda break lena bhi zaroori hai. Main kal isi time aapko message karunga. Aaj jo seekha hai, usey ghar pe try zaroori karna! Goodnight/Have a great day! 👋",
+      "Answer": "",
+      "Options": null,
+      "Type": "txt"
+    }
+  ]
+}]
